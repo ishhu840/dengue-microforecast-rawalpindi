@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:51:36",
+  "generated_at": "2026-12-04T03:32:41",
   "mode": "live",
   "engine": "weather_only",
   "weather_source": "archive + forecast",
@@ -187,7 +187,7 @@
       "alert": "Green"
     },
     {
-      "uc": "Ratta Amral",
+      "uc": "SAGRI KALAN",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -418,7 +418,14 @@
       "alert": "Green"
     },
     {
-      "uc": "RAWALPINDI CANTT-2",
+      "uc": "Ratta Amral",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "RAWALPINDI CANTT-3",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -432,14 +439,14 @@
       "alert": "Green"
     },
     {
-      "uc": "SAGRI KALAN",
+      "uc": "RAWALPINDI CANTT-2",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "RAWALPINDI CANTT-3",
+      "uc": "RAWALPINDI CANTT-1",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -460,13 +467,6 @@
       "alert": "Green"
     },
     {
-      "uc": "CHAMAN ZAR COLONY",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
       "uc": "BANGISH COLONY",
       "expected": 0.0,
       "low80": 0,
@@ -474,7 +474,7 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK HASSU(SOUTH)",
+      "uc": "CHAMAN ZAR COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -502,7 +502,7 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK NAJJU",
+      "uc": "DHOK HASSU(SOUTH)",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -558,7 +558,7 @@
       "alert": "Green"
     },
     {
-      "uc": "MUHALLA EIDGAH",
+      "uc": "DHOK NAJJU",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -586,14 +586,14 @@
       "alert": "Green"
     },
     {
-      "uc": "RAIKA MAIRA",
+      "uc": "MUHALLA EIDGAH",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "RAWALPINDI CANTT-1",
+      "uc": "RAIKA MAIRA",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
