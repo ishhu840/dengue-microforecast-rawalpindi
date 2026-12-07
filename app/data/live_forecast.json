@@ -1,460 +1,201 @@
 {
-  "generated_at": "2026-12-06T10:48:49",
+  "generated_at": "2026-12-07T12:01:47",
   "mode": "live",
   "engine": "weather_only",
   "weather_source": "archive + forecast",
   "target": {
     "year": 2026,
-    "week": 50,
-    "week_start": "2026-12-07"
+    "week": 51,
+    "week_start": "2026-12-14"
   },
-  "in_season": true,
-  "city_expected": 1.0,
+  "in_season": false,
+  "city_expected": 0.4,
   "ucs": [
     {
       "uc": "Dhoke Mangtal",
-      "expected": 0.12999999523162842,
+      "expected": 0.07000000029802322,
       "low80": 0,
-      "high80": 1,
+      "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "Dhamial",
-      "expected": 0.05000000074505806,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Dhaman Syedan",
-      "expected": 0.029999999329447746,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "LAKKHAN",
-      "expected": 0.029999999329447746,
+      "expected": 0.019999999552965164,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "DHOK ALI AKBAR",
-      "expected": 0.019999999552965164,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "CHAK JALAL DIN",
-      "expected": 0.019999999552965164,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "BANNI",
-      "expected": 0.019999999552965164,
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "DHOK MUNSHI KHAN",
-      "expected": 0.019999999552965164,
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "KOTHA KALAN",
-      "expected": 0.019999999552965164,
+      "uc": "Dhaman Syedan",
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "KHANA DAK",
-      "expected": 0.019999999552965164,
+      "uc": "CHAK JALAL DIN",
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "RANIAL",
-      "expected": 0.019999999552965164,
+      "uc": "BANNI",
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "Gulistan Colony",
-      "expected": 0.019999999552965164,
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "KOTHA KALAN",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "KHANA DAK",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "RANIAL",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "LAKKHAN",
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "Waris Khan",
-      "expected": 0.019999999552965164,
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "RAWALPINDI CANTT-9",
-      "expected": 0.019999999552965164,
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "Khurram Colony",
-      "expected": 0.019999999552965164,
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "Jhanda Chichi",
-      "expected": 0.019999999552965164,
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "BAJNIAL",
-      "expected": 0.009999999776482582,
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "Adiala",
-      "expected": 0.009999999776482582,
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "BAGGA SHEIKHAN",
-      "expected": 0.009999999776482582,
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "ASGHAR MALL SCHEME",
-      "expected": 0.009999999776482582,
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "107 UC",
-      "expected": 0.009999999776482582,
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "AFANDI COLONY",
-      "expected": 0.009999999776482582,
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "AMARPURA",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "TAKHT PARI",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "SHAH CHAN CHARAGH",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "SAGRI KALAN",
-      "expected": 0.009999999776482582,
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "DHOK DALAL",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Chakri",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Chhappar",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Chauntra",
-      "expected": 0.009999999776482582,
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
       "uc": "DHOK BABU IRFAN",
-      "expected": 0.009999999776482582,
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "BANDA",
-      "expected": 0.009999999776482582,
+      "uc": "Chhappar",
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "CHAK BELI KHAN",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "CHAH SULTAN",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "CHAHAN",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "BASALI",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Dhok Ratta",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "GANGAL",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Dhoke Chiragh Din",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "KHURRAM COLONY",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "KARTARPURA",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Gawal Mandi",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "GANJ MANDI",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "PINDORA",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "NEW KATARIAN",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "PURANA QILLA",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Purana Qila",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "MILLAT COLONY",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "LOHDRA",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Kolian Hamid",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "MOHANPURA",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "DHOK FARMAN ALI",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "DHOK HUKAM DAD",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "DHOK KHABBA",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "DHOK KALA KHAN",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "QAYYUMABAD",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "MORGAH",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Mohan Pura",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Ratta Amral",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "RAWALPINDI CANTT-3",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "RAWALPINDI CANTT-8",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "RAWALPINDI CANTT-2",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "RAWALPINDI CANTT-1",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "MUSLIM TOWN (WEST)",
-      "expected": 0.009999999776482582,
+      "uc": "Chauntra",
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
@@ -467,7 +208,7 @@
       "alert": "Green"
     },
     {
-      "uc": "BANGISH COLONY",
+      "uc": "Chakri",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -475,6 +216,48 @@
     },
     {
       "uc": "CHAMAN ZAR COLONY",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "CHAK BELI KHAN",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "BANDA",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "CHAHAN",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "CHAH SULTAN",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "BASALI",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "BANGISH COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -495,6 +278,104 @@
       "alert": "Green"
     },
     {
+      "uc": "DHOK KHABBA",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Dhoke Chiragh Din",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Dhok Ratta",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK NAJJU",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK RATTA",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK KALA KHAN",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "FAUJI COLONY",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "GANJ MANDI",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "GANGAL",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "HAZARA COLONY",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Gawal Mandi",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Ganj Mandi",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Gaggan",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK FARMAN ALI",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "DHOK HASSU(NORTH)",
       "expected": 0.0,
       "low80": 0,
@@ -503,6 +384,13 @@
     },
     {
       "uc": "DHOK HASSU(SOUTH)",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK HUKAM DAD",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -523,49 +411,63 @@
       "alert": "Green"
     },
     {
-      "uc": "Ganj Mandi",
+      "uc": "KARTARPURA",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "HAZARA COLONY",
+      "uc": "KHURRAM COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "Gaggan",
+      "uc": "MOHANPURA",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "FAUJI COLONY",
+      "uc": "Kolian Hamid",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "DHOK RATTA",
+      "uc": "LOHDRA",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "DHOK NAJJU",
+      "uc": "MILLAT COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "PIR WADHI",
+      "uc": "MUSLIM TOWN (WEST)",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Mohan Pura",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "NEW KATARIAN",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -573,6 +475,20 @@
     },
     {
       "uc": "PARIAL",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "PINDORA",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "MORGAH",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -593,6 +509,48 @@
       "alert": "Green"
     },
     {
+      "uc": "Purana Qila",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "PURANA QILLA",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "PIR WADHI",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "QAYYUMABAD",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "RAWALPINDI CANTT-1",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "RAWALPINDI CANTT-2",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "RAIKA MAIRA",
       "expected": 0.0,
       "low80": 0,
@@ -607,6 +565,34 @@
       "alert": "Green"
     },
     {
+      "uc": "RAWALPINDI CANTT-8",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "RAWALPINDI CANTT-3",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "SAGRI KALAN",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Ratta Amral",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "SAIDPUR SCHEME",
       "expected": 0.0,
       "low80": 0,
@@ -615,6 +601,20 @@
     },
     {
       "uc": "SEHAL",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "SHAH CHAN CHARAGH",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "TAKHT PARI",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
