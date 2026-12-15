@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:57:21",
+  "generated_at": "2026-12-15T22:04:07",
   "mode": "live",
   "engine": "weather_only",
   "weather_source": "archive + forecast",
@@ -26,14 +26,14 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK ALI AKBAR",
+      "uc": "AMARPURA",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "RAWALPINDI CANTT-9",
+      "uc": "DHOK ALI AKBAR",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -75,28 +75,7 @@
       "alert": "Green"
     },
     {
-      "uc": "MORGAH",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "PURANA QILLA",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Khurram Colony",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "KOTHA KALAN",
+      "uc": "Gulistan Colony",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -110,6 +89,13 @@
       "alert": "Green"
     },
     {
+      "uc": "Khurram Colony",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "Jhanda Chichi",
       "expected": 0.009999999776482582,
       "low80": 0,
@@ -117,7 +103,14 @@
       "alert": "Green"
     },
     {
-      "uc": "Gulistan Colony",
+      "uc": "KARTARPURA",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "KOTHA KALAN",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -125,6 +118,13 @@
     },
     {
       "uc": "Dhoke Chiragh Din",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK KHABBA",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -145,7 +145,7 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK KHABBA",
+      "uc": "DHOK KALA KHAN",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -173,8 +173,36 @@
       "alert": "Green"
     },
     {
+      "uc": "PURANA QILLA",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "MORGAH",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "SHAH CHAN CHARAGH",
       "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "RAWALPINDI CANTT-9",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK DALAL",
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
@@ -188,34 +216,6 @@
     },
     {
       "uc": "Chhappar",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Chauntra",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "DHOK DALAL",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Chakri",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "CHAMAN ZAR COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -285,13 +285,6 @@
       "alert": "Green"
     },
     {
-      "uc": "AMARPURA",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
       "uc": "AFANDI COLONY",
       "expected": 0.0,
       "low80": 0,
@@ -313,6 +306,13 @@
       "alert": "Green"
     },
     {
+      "uc": "Chauntra",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "CITY-46",
       "expected": 0.0,
       "low80": 0,
@@ -320,7 +320,14 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK HUKAM DAD",
+      "uc": "Chakri",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "CHAMAN ZAR COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -328,13 +335,6 @@
     },
     {
       "uc": "GANJ MANDI",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "FAUJI COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -369,6 +369,20 @@
       "alert": "Green"
     },
     {
+      "uc": "DHOK HUKAM DAD",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK HASSU(SOUTH)",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "DHOK MANGTAL",
       "expected": 0.0,
       "low80": 0,
@@ -377,20 +391,6 @@
     },
     {
       "uc": "DHOK KASHMIRIAN",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "DHOK KALA KHAN",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "DHOK HASSU(SOUTH)",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -411,14 +411,14 @@
       "alert": "Green"
     },
     {
-      "uc": "KARTARPURA",
+      "uc": "KHURRAM COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "KHURRAM COLONY",
+      "uc": "GANGAL",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -453,7 +453,7 @@
       "alert": "Green"
     },
     {
-      "uc": "GANGAL",
+      "uc": "FAUJI COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
