@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:04:07",
+  "generated_at": "2026-12-16T13:42:51",
   "mode": "live",
   "engine": "weather_only",
   "weather_source": "archive + forecast",
@@ -26,14 +26,14 @@
       "alert": "Green"
     },
     {
-      "uc": "AMARPURA",
+      "uc": "DHOK ALI AKBAR",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "DHOK ALI AKBAR",
+      "uc": "RAWALPINDI CANTT-9",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -75,14 +75,14 @@
       "alert": "Green"
     },
     {
-      "uc": "Gulistan Colony",
+      "uc": "MORGAH",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "KHANA DAK",
+      "uc": "Gulistan Colony",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -96,21 +96,21 @@
       "alert": "Green"
     },
     {
-      "uc": "Jhanda Chichi",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "KARTARPURA",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
       "uc": "KOTHA KALAN",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "KHANA DAK",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Jhanda Chichi",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -180,13 +180,6 @@
       "alert": "Green"
     },
     {
-      "uc": "MORGAH",
-      "expected": 0.009999999776482582,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
       "uc": "SHAH CHAN CHARAGH",
       "expected": 0.009999999776482582,
       "low80": 0,
@@ -194,8 +187,15 @@
       "alert": "Green"
     },
     {
-      "uc": "RAWALPINDI CANTT-9",
-      "expected": 0.009999999776482582,
+      "uc": "Chhappar",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Chauntra",
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
@@ -215,7 +215,7 @@
       "alert": "Green"
     },
     {
-      "uc": "Chhappar",
+      "uc": "CHAMAN ZAR COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -285,6 +285,13 @@
       "alert": "Green"
     },
     {
+      "uc": "AMARPURA",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "AFANDI COLONY",
       "expected": 0.0,
       "low80": 0,
@@ -306,13 +313,6 @@
       "alert": "Green"
     },
     {
-      "uc": "Chauntra",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
       "uc": "CITY-46",
       "expected": 0.0,
       "low80": 0,
@@ -327,14 +327,14 @@
       "alert": "Green"
     },
     {
-      "uc": "CHAMAN ZAR COLONY",
+      "uc": "GANJ MANDI",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "GANJ MANDI",
+      "uc": "FAUJI COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -376,14 +376,14 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK HASSU(SOUTH)",
+      "uc": "DHOK MANGTAL",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "DHOK MANGTAL",
+      "uc": "DHOK HASSU(SOUTH)",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -411,14 +411,14 @@
       "alert": "Green"
     },
     {
-      "uc": "KHURRAM COLONY",
+      "uc": "KARTARPURA",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "GANGAL",
+      "uc": "KHURRAM COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -453,7 +453,7 @@
       "alert": "Green"
     },
     {
-      "uc": "FAUJI COLONY",
+      "uc": "GANGAL",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
