@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:43:01",
+  "generated_at": "2026-12-19T08:29:56",
   "mode": "live",
   "engine": "weather_only",
   "weather_source": "archive + forecast",
@@ -33,8 +33,8 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK ALI AKBAR",
-      "expected": 0.009999999776482582,
+      "uc": "LAKKHAN",
+      "expected": 0.019999999552965164,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
@@ -61,14 +61,14 @@
       "alert": "Green"
     },
     {
-      "uc": "LAKKHAN",
+      "uc": "Dhoke Chiragh Din",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "MILLAT COLONY",
+      "uc": "LOHDRA",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -117,7 +117,7 @@
       "alert": "Green"
     },
     {
-      "uc": "Dhoke Chiragh Din",
+      "uc": "DHOK FARMAN ALI",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -145,14 +145,14 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK FARMAN ALI",
+      "uc": "DHOK BABU IRFAN",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "Waris Khan",
+      "uc": "DHOK ALI AKBAR",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -173,14 +173,28 @@
       "alert": "Green"
     },
     {
-      "uc": "PURANA QILLA",
+      "uc": "MORGAH",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "MORGAH",
+      "uc": "MILLAT COLONY",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Waris Khan",
+      "expected": 0.009999999776482582,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "PURANA QILLA",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
@@ -208,21 +222,7 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK BABU IRFAN",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
       "uc": "Chhappar",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "CHAK BELI KHAN",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -236,7 +236,7 @@
       "alert": "Green"
     },
     {
-      "uc": "CHAHAN",
+      "uc": "BANGISH COLONY",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -257,7 +257,7 @@
       "alert": "Green"
     },
     {
-      "uc": "BANGISH COLONY",
+      "uc": "ASGHAR MALL SCHEME",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -299,7 +299,7 @@
       "alert": "Green"
     },
     {
-      "uc": "ASGHAR MALL SCHEME",
+      "uc": "Chakri",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -320,13 +320,6 @@
       "alert": "Green"
     },
     {
-      "uc": "Chakri",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
       "uc": "CHAMAN ZAR COLONY",
       "expected": 0.0,
       "low80": 0,
@@ -334,7 +327,14 @@
       "alert": "Green"
     },
     {
-      "uc": "GANJ MANDI",
+      "uc": "CHAHAN",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "CHAK BELI KHAN",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -460,7 +460,7 @@
       "alert": "Green"
     },
     {
-      "uc": "MUHALLA EIDGAH",
+      "uc": "GANJ MANDI",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -481,14 +481,14 @@
       "alert": "Green"
     },
     {
-      "uc": "LOHDRA",
+      "uc": "MUHALLA EIDGAH",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "MOHANPURA",
+      "uc": "Kolian Hamid",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -502,7 +502,7 @@
       "alert": "Green"
     },
     {
-      "uc": "Kolian Hamid",
+      "uc": "MOHANPURA",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
