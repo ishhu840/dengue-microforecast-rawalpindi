@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:29:24",
+  "generated_at": "2026-12-23T09:01:41",
   "mode": "live",
   "engine": "weather_only",
   "weather_source": "archive + forecast",
@@ -13,7 +13,7 @@
   "ucs": [
     {
       "uc": "Dhoke Mangtal",
-      "expected": 0.03999999910593033,
+      "expected": 0.05000000074505806,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
