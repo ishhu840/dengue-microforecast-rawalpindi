@@ -1,26 +1,19 @@
 {
-  "generated_at": "2026-12-27T09:22:34",
+  "generated_at": "2026-12-28T10:17:50",
   "mode": "live",
   "engine": "weather_only",
   "weather_source": "archive + forecast",
   "target": {
-    "year": 2026,
-    "week": 53,
-    "week_start": "2026-12-28"
+    "year": 2027,
+    "week": 1,
+    "week_start": "2027-01-04"
   },
   "in_season": false,
-  "city_expected": 0.2,
+  "city_expected": 0.1,
   "ucs": [
     {
       "uc": "Dhoke Mangtal",
-      "expected": 0.05000000074505806,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Dhaman Syedan",
-      "expected": 0.009999999776482582,
+      "expected": 0.019999999552965164,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
@@ -33,14 +26,21 @@
       "alert": "Green"
     },
     {
-      "uc": "LAKKHAN",
-      "expected": 0.009999999776482582,
+      "uc": "107 UC",
+      "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "107 UC",
+      "uc": "ASGHAR MALL SCHEME",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "Adiala",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -145,14 +145,14 @@
       "alert": "Green"
     },
     {
-      "uc": "ASGHAR MALL SCHEME",
+      "uc": "Chhappar",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "Adiala",
+      "uc": "DHOK ALI AKBAR",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -187,21 +187,7 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK ALI AKBAR",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "Chhappar",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "DHOK KALA KHAN",
+      "uc": "DHOK FARMAN ALI",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -215,6 +201,20 @@
       "alert": "Green"
     },
     {
+      "uc": "DHOK KALA KHAN",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK KASHMIRIAN",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "DHOK HASSU(SOUTH)",
       "expected": 0.0,
       "low80": 0,
@@ -222,7 +222,7 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK FARMAN ALI",
+      "uc": "DHOK HUKAM DAD",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -243,21 +243,7 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK KASHMIRIAN",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
       "uc": "DHOK MUNSHI KHAN",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
-      "uc": "DHOK RATTA",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -271,6 +257,20 @@
       "alert": "Green"
     },
     {
+      "uc": "Dhaman Syedan",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "DHOK RATTA",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
       "uc": "Dhok Ratta",
       "expected": 0.0,
       "low80": 0,
@@ -278,7 +278,7 @@
       "alert": "Green"
     },
     {
-      "uc": "DHOK HUKAM DAD",
+      "uc": "Dhoke Chiragh Din",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
@@ -390,13 +390,6 @@
       "alert": "Green"
     },
     {
-      "uc": "Dhoke Chiragh Din",
-      "expected": 0.0,
-      "low80": 0,
-      "high80": 0,
-      "alert": "Green"
-    },
-    {
       "uc": "Khurram Colony",
       "expected": 0.0,
       "low80": 0,
@@ -405,6 +398,13 @@
     },
     {
       "uc": "Kolian Hamid",
+      "expected": 0.0,
+      "low80": 0,
+      "high80": 0,
+      "alert": "Green"
+    },
+    {
+      "uc": "LAKKHAN",
       "expected": 0.0,
       "low80": 0,
       "high80": 0,
