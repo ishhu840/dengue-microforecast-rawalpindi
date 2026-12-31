@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:49:37",
+  "generated_at": "2026-12-31T09:49:14",
   "mode": "live",
   "engine": "weather_only",
   "weather_source": "archive + forecast",
@@ -12,14 +12,14 @@
   "city_expected": 0.1,
   "ucs": [
     {
-      "uc": "Dhoke Mangtal",
-      "expected": 0.019999999552965164,
+      "uc": "Dhamial",
+      "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
       "alert": "Green"
     },
     {
-      "uc": "Dhamial",
+      "uc": "Dhoke Mangtal",
       "expected": 0.009999999776482582,
       "low80": 0,
       "high80": 0,
